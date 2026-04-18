@@ -1,0 +1,83 @@
+
+VESA BIOS Extensions compatibility testing program
+1990 Everex Systems, Inc.
+
+---------------------------------------
+
+VESA VGA Information:
+    VESA Signature: VESA
+    VESA Version  : v1.0
+    OEM String    : Everex Viewpoint VRAM VGA
+    Capabilities  : 00000000000000000000000000000000
+    Modes         : 
+        00A0h 0104h 00A1h 0106h 00B2h 0105h 00A0h 0104h 
+        00B2h 0105h 006Ah 0082h 0102h 0083h 0084h 0087h 
+        0088h 008Ah 008Bh 008Eh 008Fh 0094h 0100h 0095h 
+        0096h 0098h 00B0h 0101h 00B1h 0103h 00C0h 00D0h 
+---------------------------------------
+
+Mode Information:
+    00A0h  1024x768x4 4bpp  8x16 Color A:A000  WB:A000 R 16 Grfx
+            Present.      BIOS  128 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0104h  1024x768x4 4bpp  8x16 Color A:A000  WB:A000 R 16 Grfx
+            Present.      BIOS  128 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    00A1h  1280x1024x4 4bpp  8x16 Color A:A000  WB:A000 R 16 Grfx
+            Present.      BIOS  160 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0106h  1280x1024x4 4bpp  8x16 Color A:A000  WB:A000 R 16 Grfx
+            Present.      BIOS  160 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    00B2h  1024x768x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  1024 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0105h  1024x768x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  1024 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    00A0h  1024x768x4 4bpp  8x16 Color A:A000  WB:A000 R 16 Grfx
+            Present.      BIOS  128 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0104h  1024x768x4 4bpp  8x16 Color A:A000  WB:A000 R 16 Grfx
+            Present.      BIOS  128 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    00B2h  1024x768x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  1024 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0105h  1024x768x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  1024 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    006Ah   800x600x4 4bpp  8x14 Color A:A000  WB:A000 R 16 Grfx
+            Present.      BIOS  100 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0082h   800x600x4 4bpp  8x14 Color A:A000  WB:A000 R 16 Grfx
+            Present.      BIOS  100 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0102h   800x600x4 4bpp  8x14 Color A:A000  WB:A000 R 16 Grfx
+            Present.      BIOS  100 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0083h    80x 34   4bpp  8x14 Color A:B800  W         Text
+            Present.      BIOS  160 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    0084h    80x 60   4bpp  8x 8 Color A:B800  W         Text
+            Present.      BIOS  160 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    0087h   100x 43   4bpp  8x14 Color A:B800  W         Text
+            Present.      BIOS  200 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    0088h   100x 75   4bpp  8x 8 Color A:B800  W         Text
+            Present.      BIOS  200 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    008Ah   132x 25   4bpp  8x14 Color A:B800  W         Text
+            Present.      BIOS  264 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    008Bh   132x 44   4bpp  8x 8 Color A:B800  W         Text
+            Present.      BIOS  264 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    008Eh   132x 25   1bpp  8x14 Mono  A:B000  W         Text
+            Present.      BIOS  264 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    008Fh   132x 44   1bpp  8x 8 Mono  A:B000  W         Text
+            Present.      BIOS  264 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    0094h   640x400x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  640 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0100h   640x400x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  640 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0095h   512x480x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  512 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0096h    80x 30   4bpp  8x16 Color A:B800  W         Text
+            Present.      BIOS  160 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    0098h   100x 37   4bpp  8x16 Color A:B800  W         Text
+            Present.      BIOS  200 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    00B0h   640x480x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  640 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0101h   640x480x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  640 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    00B1h   800x600x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  800 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    0103h   800x600x1 8bpp  8x16 Color A:A000  WB:A000 R Packed Pixel Grfx
+            Present.      BIOS  800 raster.  Win: 64Kx64K  WinFunc: C000:4126
+    00C0h   132x 30   4bpp  8x16 Color A:B800  W         Text
+            Present.      BIOS  264 raster.  Win: 32Kx32K  WinFunc: 0000:0000
+    00D0h   132x 30   1bpp  8x16 Mono  A:B000  W         Text
+            Present.      BIOS  264 raster.  Win: 32Kx32K  WinFunc: 0000:0000

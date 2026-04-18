@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------
+Everex VESA Software 			GL:09/19/90
+-------------------------------------------------------------------------
+
+  Date    Time   Name
+  ----    ----   ----
+01-30-90  14:25  README.DOC	- General VESA information
+01-11-90  07:43  VESA.DOC	- Complete v1.00 programming info (Everex)
+01-30-90  14:28  VESA.COM	- VESA TSR for all Everex VGAs
+01-30-90  13:50  VESAOFF.COM	- Temporarily disable Everex VESA TSR
+01-30-90  13:50  VESAON.COM	- Re-enable Everex VESA TSR
+9-19-90   8:14a	 EVRXVESA OUT	- Example output of TESTVESA
+				  (in \samples subdirectory)
+
+-------------------------------------------------------------------------
+

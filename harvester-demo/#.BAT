@@ -1,0 +1,2 @@
+cd harvdemo
+install.exe
