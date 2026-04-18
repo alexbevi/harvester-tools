@@ -4,6 +4,8 @@ Harvester Resource Explorer is a companion tool for the [Harvester](https://en.w
 
 The goal is practical format validation while reconstructing the engine: find a resource by path, check which archive or disc it came from, preview the decoded content, and compare behavior against the native game data.
 
+![](/docs/Greenshot%202026-04-18%2013.27.43.png)
+
 ## Capabilities
 
 The explorer can discover Harvester archive sets from `INDEX.001`, `INDEX.002`, and `INDEX.003` sidecars paired with `HARVEST.DAT`, `SOUND.DAT`, and `HARVEST2.DAT`. It also scans loose resources under the selected data root.
