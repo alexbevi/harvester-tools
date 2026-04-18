@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+._*
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging outputs
+build/
+dist/
+*.egg-info/
+
+# Editor and local tool state
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Runtime scratch files
+*.log
+*.tmp
+*.temp
