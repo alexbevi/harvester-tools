@@ -57,7 +57,7 @@ INDEX_SIGNATURE = b"XFLE"
 LOOSE_SUFFIXES = {".abm", ".bm", ".cmp", ".fst", ".idx", ".pal", ".scr", ".wav"}
 IMAGE_SUFFIXES = {".abm", ".bm", ".fst", ".pal"}
 SEARCHABLE_COLUMNS = ("source", "path", "type", "size")
-INDEX_NAME_RE = re.compile(r"^(?P<prefix>\d+)?INDEX\.(?P<set>00[1-3])$", re.IGNORECASE)
+INDEX_NAME_RE = re.compile(r"^INDEX\.(?P<set>00[1-3])$", re.IGNORECASE)
 
 DEFAULT_DATA_ROOT_CANDIDATES = [
     Path("/Users/alex/Downloads/Harvester_1996/HARVEST/iso/Harvester"),
@@ -478,14 +478,12 @@ class HarvesterInstall:
                 match = INDEX_NAME_RE.match(child.name)
                 if not match:
                     continue
-                prefix = match.group("prefix") or ""
                 set_id = int(match.group("set")[-1])
-                data_name = prefix + ARCHIVE_SET_TO_DATA_NAME[set_id]
+                data_name = ARCHIVE_SET_TO_DATA_NAME[set_id]
                 data_path = candidate_dir / data_name
                 if not data_path.exists():
                     continue
-                disc = int(prefix) if prefix else dir_disc
-                archive_entries.extend(parse_index_file(child, data_path, disc=disc, set_id=set_id))
+                archive_entries.extend(parse_index_file(child, data_path, disc=dir_disc, set_id=set_id))
 
         loose_entries: list[ResourceEntry] = []
         for path in sorted(root.rglob("*")):
@@ -493,8 +491,6 @@ class HarvesterInstall:
                 continue
             relative = path.relative_to(root).as_posix()
             if INDEX_NAME_RE.match(path.name):
-                continue
-            if re.match(r"^\d+(HARVEST\.DAT|HARVEST2\.DAT|SOUND\.DAT)$", path.name, re.IGNORECASE):
                 continue
             suffix = path.suffix.lower()
             if suffix not in LOOSE_SUFFIXES and path.name.lower() != "dialogue.idx":
@@ -1424,7 +1420,7 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         "data_root",
         nargs="?",
         default=str(discover_default_data_root()),
-        help="Harvester data root containing prefixed INDEX/DAT files and loose resources",
+        help="Harvester data root containing INDEX/DAT files and loose resources",
     )
     parser.add_argument(
         "--validate",
